@@ -331,7 +331,37 @@ const templateData = {
         importance: "This project is extremely important to me because it is the first programming language I have ever made. Working on Scuff opened my eyes to how other programming languages accomplish certain tasks like multithreading, reading input, and handling functions.",
         playPage: 'https://rottale1.itch.io/scuff',
     },
+    '47': {
+        name: 'Very Human Replies',
+        image: '../images/vrh.png',
+        description: `A plugin designed for Instagram on the web browser that adds an auto-reply button to every reel. Clicking the auto-reply button opens the reel, allowing an LLM to "watch" and reply to the video on your behalf (it even hearts the reel for you).`,
+        importance: "This project is important to me because it was my first time using multiple APIs. The first API is for Instagram specifically navigating around the webpage, and the second is for the AI model that reads and writes the reply.",
+        playPage: 'https://github.com/RealRottale1/Playground/tree/main/VeryHumanRepliesPlugin',
+    },
+    '48': {
+        name: 'Ultimate Boggle Solver App',
+        image: '../images/ubbsSS.png',
+        description: `A mobile app designed to allow users to quickly scan any boggle board and find all the words on the board. Compatible with any boggle, big boggle, or super big boggle board.`,
+        importance: "This project is very important to me because it was my first project to incorporate Claude Code into the design. I learned how to prompt Claude to generate the algorithms and interfaces that I designed.",
+        playPage: 'https://github.com/RealRottale1/BoggleApp',
+    },
+    '49': {
+        name: 'Wordle Assister',
+        image: '../images/wordleAid.png',
+        description: `A plugin for the official worlde website. It auto recommends the next best word based on what is currently known about the word.`,
+        importance: "This project is important because it was the first project that I utilized a hybrid of Claude and self-coding. I wrote the base code for storing and eliminating invalid words and tasked Claude with implementing my outline for suggesting the next best word.",
+        playPage: 'https://github.com/RealRottale1/wordleAid',
+    },
+    '50': {
+        name: 'Minecraft Match',
+        image: '../images/minecraftMatchSS.png',
+        description: `A puzzle game based around the Minecraft crafting recipies. Your goal is to find the shortest path from a given inventory to a specific item.`,
+        importance: "This game is very important to me because it reshaped my perspective of the programming industry. Anyone can make an app with AI, but if they don't understand how code works, they won't be able to define a solid outline. Without this guidance, you end up with vulnerabilities and unwanted results.",
+        playPage: '../Minecraft_Match/web/index.html',
+    },
 };
+
+
 
 let pageID = window.location.search.replace('?pageID=','');
 if (!templateData[pageID]) {

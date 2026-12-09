@@ -1,0 +1,338 @@
+{
+  "BattleForLyrinth/main.js": {
+    "mtime": 1796758170.2201192,
+    "seen": 1796758398.9641569,
+    "ast_hash": "fe9a31b4a681edc670c13458e9cc7cba",
+    "semantic_hash": "fe9a31b4a681edc670c13458e9cc7cba"
+  },
+  "EasierMathSymbols/manifest.json": {
+    "mtime": 1796758170.2207143,
+    "seen": 1796758398.964161,
+    "ast_hash": "5e94259708403b37a55f129284342cf3",
+    "semantic_hash": "5e94259708403b37a55f129284342cf3"
+  },
+  "EasierMathSymbols/popup.js": {
+    "mtime": 1796758170.220894,
+    "seen": 1796758398.964163,
+    "ast_hash": "9d43dacdb74b7a26e86105bf3d69d9b1",
+    "semantic_hash": "9d43dacdb74b7a26e86105bf3d69d9b1"
+  },
+  "Minecraft_Match/mc_recipes.json": {
+    "mtime": 1796758189.190452,
+    "seen": 1796758398.964164,
+    "ast_hash": "006abe241eb655967be02804bb01cd84",
+    "semantic_hash": "006abe241eb655967be02804bb01cd84"
+  },
+  "Minecraft_Match/web/build.sh": {
+    "mtime": 1796758189.1990092,
+    "seen": 1796758398.9641652,
+    "ast_hash": "08cf667f412cb579c9ceffe623a8f7b2",
+    "semantic_hash": "08cf667f412cb579c9ceffe623a8f7b2"
+  },
+  "Minecraft_Match/web/fonts/make-font.py": {
+    "mtime": 1796758189.1996644,
+    "seen": 1796758398.964166,
+    "ast_hash": "2dafb5d092a710133b675b7c6fba97d5",
+    "semantic_hash": "2dafb5d092a710133b675b7c6fba97d5"
+  },
+  "Minecraft_Match/web/goals.json": {
+    "mtime": 1796758189.2002692,
+    "seen": 1796758398.9641669,
+    "ast_hash": "270b69c64a4c9ac9ca96f7d4cb22ff90",
+    "semantic_hash": "270b69c64a4c9ac9ca96f7d4cb22ff90"
+  },
+  "Minecraft_Match/web/main.js": {
+    "mtime": 1796758189.2008638,
+    "seen": 1796758398.9641669,
+    "ast_hash": "e7fcc58a009c95b4ab3e28eeb325109b",
+    "semantic_hash": "e7fcc58a009c95b4ab3e28eeb325109b"
+  },
+  "Minecraft_Match/web/render/make-renders.mjs": {
+    "mtime": 1796758189.20151,
+    "seen": 1796758398.9641678,
+    "ast_hash": "c2bbc613895deba405a60beb24ff5062",
+    "semantic_hash": "c2bbc613895deba405a60beb24ff5062"
+  },
+  "Minecraft_Match/web/render/render.js": {
+    "mtime": 1796758189.2023525,
+    "seen": 1796758398.964169,
+    "ast_hash": "fd3f1dbb2715ec1faf2a3e774d1c0885",
+    "semantic_hash": "fd3f1dbb2715ec1faf2a3e774d1c0885"
+  },
+  "Minecraft_Match/web/textures.js": {
+    "mtime": 1796758189.377859,
+    "seen": 1796758398.96417,
+    "ast_hash": "aa4f4d921bf508d3604d303e973360c0",
+    "semantic_hash": "aa4f4d921bf508d3604d303e973360c0"
+  },
+  "Minecraft_Match/web/worker.js": {
+    "mtime": 1796758189.378074,
+    "seen": 1796758398.964171,
+    "ast_hash": "fa6c1e06027e12b3c87572e2bdab925d",
+    "semantic_hash": "fa6c1e06027e12b3c87572e2bdab925d"
+  },
+  "NotWECIBMCSimulator/main.js": {
+    "mtime": 1781302950.4880192,
+    "seen": 1796758398.9641721,
+    "ast_hash": "e4d496cdba83db0572190198e99609e5",
+    "semantic_hash": "e4d496cdba83db0572190198e99609e5"
+  },
+  "RecursiveTreeSimulator/main.js": {
+    "mtime": 1796758170.2213438,
+    "seen": 1796758398.9641721,
+    "ast_hash": "c82555d6f7e960198a80373581e3a0ee",
+    "semantic_hash": "c82555d6f7e960198a80373581e3a0ee"
+  },
+  "chemistryBalancing/balance.js": {
+    "mtime": 1753373078.0466037,
+    "seen": 1796758398.964173,
+    "ast_hash": "338b2704757007fa0ccf2f2a6d6df72e",
+    "semantic_hash": "338b2704757007fa0ccf2f2a6d6df72e"
+  },
+  "main.js": {
+    "mtime": 1796758170.2455058,
+    "seen": 1796758398.964174,
+    "ast_hash": "3d5e107cab18a67c243bc8c0407a2c84",
+    "semantic_hash": "3d5e107cab18a67c243bc8c0407a2c84"
+  },
+  "mineSweeper/highDensityMineSweeper.js": {
+    "mtime": 1776017434.9126806,
+    "seen": 1796758398.964175,
+    "ast_hash": "ddc70fe56b12754697812bd29bf40d4c",
+    "semantic_hash": "ddc70fe56b12754697812bd29bf40d4c"
+  },
+  "mineSweeper/lowDensityMineSweeper.js": {
+    "mtime": 1776017436.2761674,
+    "seen": 1796758398.964176,
+    "ast_hash": "454dca2e5400b32ea1635d7cd0fb0d30",
+    "semantic_hash": "454dca2e5400b32ea1635d7cd0fb0d30"
+  },
+  "myPortfolio/educationPages/main.js": {
+    "mtime": 1796758170.2459748,
+    "seen": 1796758398.964176,
+    "ast_hash": "5636538117635d6888025d4bca91276b",
+    "semantic_hash": "5636538117635d6888025d4bca91276b"
+  },
+  "myPortfolio/main.js": {
+    "mtime": 1796758170.2462385,
+    "seen": 1796758398.964177,
+    "ast_hash": "a61c68b97f95c11af86005eab6b243c2",
+    "semantic_hash": "a61c68b97f95c11af86005eab6b243c2"
+  },
+  "myPortfolio/portfolioPages/main.js": {
+    "mtime": 1796758170.2464657,
+    "seen": 1796758398.9641778,
+    "ast_hash": "71078b0c552c252043c1a40b285e21c0",
+    "semantic_hash": "71078b0c552c252043c1a40b285e21c0"
+  },
+  "redBattleUndyingCopy/main.js": {
+    "mtime": 1796758170.2470858,
+    "seen": 1796758398.964179,
+    "ast_hash": "dc2ba395f34809be33f22d53a0041ef2",
+    "semantic_hash": "dc2ba395f34809be33f22d53a0041ef2"
+  },
+  "replitHistoryPages/replitHistoryTemplateLoader.js": {
+    "mtime": 1796758170.2476394,
+    "seen": 1796758398.96418,
+    "ast_hash": "d1c8034b45bffb6617df0c4e0b033d57",
+    "semantic_hash": "d1c8034b45bffb6617df0c4e0b033d57"
+  },
+  "replitPages/replitPagesTemplateLoader.js": {
+    "mtime": 1796758170.2481298,
+    "seen": 1796758398.964181,
+    "ast_hash": "5da8c393d3decfd31628bde56ec8765d",
+    "semantic_hash": "5da8c393d3decfd31628bde56ec8765d"
+  },
+  "scratchHistoryPages/scratchHistoryTemplateLoader.js": {
+    "mtime": 1796758170.2485125,
+    "seen": 1796758398.964182,
+    "ast_hash": "90bae2dfcbcdc279c2a9eed8f6d9db56",
+    "semantic_hash": "90bae2dfcbcdc279c2a9eed8f6d9db56"
+  },
+  "scratchPages/scratchTemplateLoader.js": {
+    "mtime": 1796758170.2490892,
+    "seen": 1796758398.964183,
+    "ast_hash": "8a0f87dfc09d31c8529acca5ae32fe22",
+    "semantic_hash": "8a0f87dfc09d31c8529acca5ae32fe22"
+  },
+  "studioHistoryPages/studioHistoryTemplateLoader.js": {
+    "mtime": 1796758170.2494755,
+    "seen": 1796758398.964183,
+    "ast_hash": "8579829fa183a94dbffdad49629cfa23",
+    "semantic_hash": "8579829fa183a94dbffdad49629cfa23"
+  },
+  "studioPages/studioTemplateLoader.js": {
+    "mtime": 1796758170.249799,
+    "seen": 1796758398.964184,
+    "ast_hash": "17a15ab7e0da96ce21fadf773feeb156",
+    "semantic_hash": "17a15ab7e0da96ce21fadf773feeb156"
+  },
+  "ticTacToeCopy/script.js": {
+    "mtime": 1753373078.1386125,
+    "seen": 1796758398.964185,
+    "ast_hash": "b5729768c22c16d924b9531d69d95162",
+    "semantic_hash": "b5729768c22c16d924b9531d69d95162"
+  },
+  "vsStudioHistoryPages/vsStudioHistoryTemplateLoader.js": {
+    "mtime": 1796758170.2502165,
+    "seen": 1796758398.9641862,
+    "ast_hash": "f37aee8bb07fa6ee292c89cbe5d30f51",
+    "semantic_hash": "f37aee8bb07fa6ee292c89cbe5d30f51"
+  },
+  "vsStudioPages/vsStudioTemplateLoader.js": {
+    "mtime": 1796758170.2506583,
+    "seen": 1796758398.964187,
+    "ast_hash": "6ee58fa5ecf68475183b713bf048691d",
+    "semantic_hash": "6ee58fa5ecf68475183b713bf048691d"
+  },
+  "BattleForLyrinth/index.html": {
+    "mtime": 1772452606.6602843,
+    "seen": 1796758398.964187,
+    "ast_hash": "41d93cac8902abf223464332b1bc1592",
+    "semantic_hash": "41d93cac8902abf223464332b1bc1592"
+  },
+  "Minecraft_Match/instruction.txt": {
+    "mtime": 1796758189.187195,
+    "seen": 1796758398.9641879,
+    "ast_hash": "ddc03abd9da0f772675da062b9c2312d",
+    "semantic_hash": "ddc03abd9da0f772675da062b9c2312d"
+  },
+  "Minecraft_Match/web/index.html": {
+    "mtime": 1796758189.200528,
+    "seen": 1796758398.9641888,
+    "ast_hash": "79daca405676b64d37b48b55b4ee2cb0",
+    "semantic_hash": "79daca405676b64d37b48b55b4ee2cb0"
+  },
+  "NotWECIBMCSimulator/DEMO.txt": {
+    "mtime": 1781302950.324037,
+    "seen": 1796758398.96419,
+    "ast_hash": "50d85b26dc3cca8c22c586537d768707",
+    "semantic_hash": "50d85b26dc3cca8c22c586537d768707"
+  },
+  "NotWECIBMCSimulator/README.md": {
+    "mtime": 1781302950.3501675,
+    "seen": 1796758398.964191,
+    "ast_hash": "43a51f657c761a75c60d2cb1baf8d524",
+    "semantic_hash": "43a51f657c761a75c60d2cb1baf8d524"
+  },
+  "NotWECIBMCSimulator/index.html": {
+    "mtime": 1781302950.4874,
+    "seen": 1796758398.964191,
+    "ast_hash": "879af86d8fd46cda1a01580dce1d74e7",
+    "semantic_hash": "879af86d8fd46cda1a01580dce1d74e7"
+  },
+  "README.md": {
+    "mtime": 1796758170.2209778,
+    "seen": 1796758398.964192,
+    "ast_hash": "cb6daae78db38f336385a742770a736c",
+    "semantic_hash": "cb6daae78db38f336385a742770a736c"
+  },
+  "RecursiveTreeSimulator/index.html": {
+    "mtime": 1796758170.2211456,
+    "seen": 1796758398.964193,
+    "ast_hash": "410ddd17acbaed9f2fdab3e055b042e3",
+    "semantic_hash": "410ddd17acbaed9f2fdab3e055b042e3"
+  },
+  "chemistryBalancing/index.html": {
+    "mtime": 1753373078.0466964,
+    "seen": 1796758398.964194,
+    "ast_hash": "eeb73003c3ca94ab98178e5ba792428d",
+    "semantic_hash": "eeb73003c3ca94ab98178e5ba792428d"
+  },
+  "coolMath/coolmath.html": {
+    "mtime": 1753373078.046929,
+    "seen": 1796758398.964195,
+    "ast_hash": "d2db46ee2463f30999c5adfeab2cd890",
+    "semantic_hash": "d2db46ee2463f30999c5adfeab2cd890"
+  },
+  "index.html": {
+    "mtime": 1796758170.2450056,
+    "seen": 1796758398.964195,
+    "ast_hash": "0a1175a7d13f1c006ba8164325f88b52",
+    "semantic_hash": "0a1175a7d13f1c006ba8164325f88b52"
+  },
+  "myPortfolio/educationPages/education.html": {
+    "mtime": 1796758170.2457452,
+    "seen": 1796758398.9641962,
+    "ast_hash": "f5a41b05df1d7ec0a5c8955981ff7b70",
+    "semantic_hash": "f5a41b05df1d7ec0a5c8955981ff7b70"
+  },
+  "myPortfolio/index.html": {
+    "mtime": 1796758170.2460487,
+    "seen": 1796758398.9641972,
+    "ast_hash": "d56ab14a8f315dabe75fbee5c1a4cc37",
+    "semantic_hash": "d56ab14a8f315dabe75fbee5c1a4cc37"
+  },
+  "myPortfolio/portfolioPages/projects.html": {
+    "mtime": 1796758170.2465818,
+    "seen": 1796758398.9641979,
+    "ast_hash": "6f1dcd9ede4891457c9567ee5da85b42",
+    "semantic_hash": "6f1dcd9ede4891457c9567ee5da85b42"
+  },
+  "redBattleUndyingCopy/index.html": {
+    "mtime": 1753373078.1109502,
+    "seen": 1796758398.9641988,
+    "ast_hash": "7072dda54bfd6b5154f8b2400a7e23d8",
+    "semantic_hash": "7072dda54bfd6b5154f8b2400a7e23d8"
+  },
+  "replitHistoryPages/replitHistoryTemplate.html": {
+    "mtime": 1781302950.4947884,
+    "seen": 1796758398.9641988,
+    "ast_hash": "93767abb38982cd8b4d6bd4dac6a5318",
+    "semantic_hash": "93767abb38982cd8b4d6bd4dac6a5318"
+  },
+  "replitPages/replitPagesTemplate.html": {
+    "mtime": 1781302950.4949884,
+    "seen": 1796758398.9642,
+    "ast_hash": "723c72d1fa7b26f6039fba27f31851ba",
+    "semantic_hash": "723c72d1fa7b26f6039fba27f31851ba"
+  },
+  "scratchHistoryPages/scratchHistoryTemplate.html": {
+    "mtime": 1753373078.1373224,
+    "seen": 1796758398.964201,
+    "ast_hash": "5e15f31a5532cccc56f57b0c7e719a95",
+    "semantic_hash": "5e15f31a5532cccc56f57b0c7e719a95"
+  },
+  "scratchPages/scratchTemplate.html": {
+    "mtime": 1753373078.1376052,
+    "seen": 1796758398.964202,
+    "ast_hash": "e47ea3475ade6127ba0a6e4fbeb35b63",
+    "semantic_hash": "e47ea3475ade6127ba0a6e4fbeb35b63"
+  },
+  "snakeGameCopy/index.html": {
+    "mtime": 1753373078.1378314,
+    "seen": 1796758398.964202,
+    "ast_hash": "47f6a3fb7d76d374e9f68598c084caf6",
+    "semantic_hash": "47f6a3fb7d76d374e9f68598c084caf6"
+  },
+  "studioHistoryPages/studioHistoryTemplate.html": {
+    "mtime": 1776014876.4789517,
+    "seen": 1796758398.9642031,
+    "ast_hash": "c081a38abbffe7e7bea204404a8667c0",
+    "semantic_hash": "c081a38abbffe7e7bea204404a8667c0"
+  },
+  "studioPages/studioTemplate.html": {
+    "mtime": 1776014928.88969,
+    "seen": 1796758398.964204,
+    "ast_hash": "d68c12947e510ffc280a2f8935d830cd",
+    "semantic_hash": "d68c12947e510ffc280a2f8935d830cd"
+  },
+  "ticTacToeCopy/index.html": {
+    "mtime": 1753373078.1384897,
+    "seen": 1796758398.964205,
+    "ast_hash": "59c0dfe4eec0798b676294789d274869",
+    "semantic_hash": "59c0dfe4eec0798b676294789d274869"
+  },
+  "vsStudioHistoryPages/vsStudioHistoryTemplate.html": {
+    "mtime": 1753373078.1389208,
+    "seen": 1796758398.964206,
+    "ast_hash": "f73e58ce6ec0dbcfefa671e1344c8fbe",
+    "semantic_hash": "f73e58ce6ec0dbcfefa671e1344c8fbe"
+  },
+  "vsStudioPages/vsStudioTemplate.html": {
+    "mtime": 1753373078.1392272,
+    "seen": 1796758398.9642072,
+    "ast_hash": "1b388b82c31ed45ab8fa65f013159f02",
+    "semantic_hash": "1b388b82c31ed45ab8fa65f013159f02"
+  }
+}
